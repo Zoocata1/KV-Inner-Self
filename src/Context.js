@@ -5,4 +5,4 @@ const modifier = (text) => {
   // Any other context modifier scripts can go here
   return { text, stop };
 };
-modifier(text)
+modifier(text);
