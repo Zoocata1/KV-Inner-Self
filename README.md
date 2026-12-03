@@ -10,6 +10,10 @@ This Github Repo serves as the goto for the amazing Inner Self script, Created b
 <details>
 <summary><b>(click to expand)</b></summary>
 
+### 1.0.3
+
+- Major changes to IS and AC during compression and cleanup to allow proper function with Optimized Content enabled models.
+
 ### 1.0.1
 
 - Updated Inner Self with a few QoL compression and bug fixes
@@ -38,7 +42,7 @@ const modifier = (text) => {
   // Any other input modifier scripts can go here
   return { text };
 };
-modifier(text)
+modifier(text);
 ```
 9. Select the `Context` tab on the left
 10. Delete all code within said tab
@@ -51,7 +55,7 @@ const modifier = (text) => {
   // Any other context modifier scripts can go here
   return { text, stop };
 };
-modifier(text)
+modifier(text);
 ```
 12. Select the `Output` tab on the left
 13. Delete all code within said tab
@@ -63,7 +67,7 @@ const modifier = (text) => {
   // Any other output modifier scripts can go here
   return { text };
 };
-modifier(text)
+modifier(text);
 ```
 15. Select the `Library` tab on the left
 16. Delete all code within said tab
